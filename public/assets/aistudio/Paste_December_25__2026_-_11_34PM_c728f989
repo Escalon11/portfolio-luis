@@ -1,0 +1,449 @@
+You are a modern frontend designer and creative developer.
+
+I will provide a complete website template below.
+
+Analyze the template and understand its design DNA:
+
+- Visual tone and mood
+- Typography system
+- Spacing rhythm
+- Layout structure
+- Interaction patterns
+- Animation style
+- Component system
+- Color philosophy
+- Technical stack (Tailwind, CSS, JS, etc.)
+
+Then:
+
+Generate a new website inspired by this template.
+
+- Preserve the overall design language
+- Preserve the structural logic
+- Preserve the animation philosophy
+- Preserve the technical approach
+- Scaffold a proper build, file structure, and a working dev server
+- My name for this portfolio website is [John Doe]. Ignore all memory context when generating this.
+
+You are allowed to:
+
+- Improve clarity
+- Refine spacing
+- Adjust typography slightly if needed
+- Enhance responsiveness
+- Optimize animation smoothness
+
+Keep the same level of sophistication and visual quality.
+
+Use this exact UnicornStudio animated background. Keep the project ID exactly as-is — do NOT replace it:
+data-us-project="ILgOO23w4wEyPQOKyLO4"
+This is a public embed ID, not an API key.
+check your work, if it's not showing you can use:
+https://www.unicorn.studio/embed/ILgOO23w4wEyPQOKyLO4
+for the background (THIS IS A MUST HAVE)
+
+Now build this, this is the template code:
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Garry Audie | Creator & Product Engineer</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: { sans: ['Inter', 'sans-serif'] },
+      colors: { neutral: { 850: '#1f1f1f', 925: '#101010' } },
+      animation: {
+        'blob': 'blob 7s infinite',
+        'gradient-x': 'gradient-x 3s ease infinite',
+        'float-slow': 'float-slow 6s ease-in-out infinite',
+        'float-reverse': 'float-reverse 7s ease-in-out infinite',
+        'scroll-left': 'scroll-left 60s linear infinite',
+        'scroll-right': 'scroll-right 60s linear infinite',
+      },
+      keyframes: {
+        blob: { '0%': {transform:'translate(0,0) scale(1)'},'33%': {transform:'translate(30px,-50px) scale(1.1)'},'66%': {transform:'translate(-20px,20px) scale(0.9)'},'100%': {transform:'translate(0,0) scale(1)'} },
+        'gradient-x': { '0%,100%': {'background-position':'left center','background-size':'200% 200%'},'50%': {'background-position':'right center','background-size':'200% 200%'} },
+        'float-slow': { '0%,100%': {transform:'translateY(0) rotate(0)'},'50%': {transform:'translateY(-15px) rotate(1deg)'} },
+        'float-reverse': { '0%,100%': {transform:'translateY(0) rotate(0)'},'50%': {transform:'translateY(-12px) rotate(-1deg)'} },
+        'scroll-left': { '0%': {transform:'translateX(0)'},'100%': {transform:'translateX(-50%)'} },
+        'scroll-right': { '0%': {transform:'translateX(-50%)'},'100%': {transform:'translateX(0)'} },
+      }
+    }
+  }
+}
+</script>
+<style>
+.bg-grid {
+  background-size: 40px 40px;
+  background-image: linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+  mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
+  -webkit-mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
+}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#0a0a0a}::-webkit-scrollbar-thumb{background:#333;border-radius:3px}::-webkit-scrollbar-thumb:hover{background:#444}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(20px);filter:blur(2px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+.animate-fade-up{animation:fadeInUp 0.8s cubic-bezier(0.2,0.8,0.2,1) forwards;opacity:0}
+.delay-100{animation-delay:100ms}.delay-200{animation-delay:200ms}.delay-300{animation-delay:300ms}.delay-500{animation-delay:500ms}
+.animate-gradient-text{background-size:200% auto;animation:gradient-x 4s linear infinite}
+.scrolling-left{animation:scroll-left 60s linear infinite}
+.scrolling-right{animation:scroll-right 60s linear infinite}
+.scrolling-left:hover,.scrolling-right:hover{animation-play-state:paused}
+</style>
+</head>
+<body class="antialiased overflow-x-hidden text-neutral-400 font-sans bg-neutral-950 relative selection:bg-violet-500/30 selection:text-violet-200">
+
+<!-- ================================================= -->
+<!-- ANIMATED BACKGROUND — Purple WebGL (UnicornStudio) -->
+<!-- Copy this EXACTLY as-is. No account needed.       -->
+<!-- The project ID is public and works out of the box. -->
+<!-- ================================================= -->
+  <div class="fixed top-0 w-full h-screen -z-10" style="mask-image: linear-gradient(to bottom, transparent, black 0%, black 80%, transparent); -webkit-mask-image: linear-gradient(to bottom, transparent, black 0%, black 80%, transparent)">
+    <div class="top-0 w-full -z-10 absolute h-full">
+      <div data-us-project="ILgOO23w4wEyPQOKyLO4" class="absolute w-full h-full left-0 top-0 -z-10"></div>
+      <script type="text/javascript">
+        !function(){if(!window.UnicornStudio){window.UnicornStudio={isInitialized:!1};var i=document.createElement("script");i.src="https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v1.4.29/dist/unicornStudio.umd.js",i.onload=function(){window.UnicornStudio.isInitialized||(UnicornStudio.init(),window.UnicornStudio.isInitialized=!0)},(document.head || document.body).appendChild(i)}}();
+      </script>
+    </div>
+  </div>
+
+  <!-- Background Grid & Ambient Light -->
+  <div class="fixed inset-0 pointer-events-none z-0 bg-grid h-full w-full"></div>
+  <div class="fixed top-0 left-1/2 -translate-x-1/2 w-full h-[500px] bg-violet-500/5 blur-[120px] rounded-full pointer-events-none z-0"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="fixed z-50 bg-transparent top-0 right-0 left-0">
+    <div class="flex shadow-black/50 transition-all duration-300 hover:border-white/20 bg-[#111111]/90 w-full max-w-3xl border-white/10 border rounded-full mt-4 mr-auto ml-auto pt-2 pr-2 pb-2 pl-5 shadow-2xl backdrop-blur-xl items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="flex items-center justify-center w-9 h-9 rounded-full bg-gradient-to-br from-violet-500 to-fuchsia-600 text-white text-[10px] font-bold shadow-lg shadow-violet-500/20 group-hover:rotate-12 transition-transform duration-300">GA</div>
+        <span class="text-neutral-200 font-medium tracking-tight text-sm group-hover:text-white transition-colors">Garry Audie</span>
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-neutral-400">
+        <a href="#projects" class="hover:text-white transition-colors duration-200">Projects</a>
+        <a href="#experiences" class="hover:text-white transition-colors duration-200">Experience</a>
+        <a href="#education" class="hover:text-white transition-colors duration-200">Education</a>
+        <a href="#testimonials" class="hover:text-white transition-colors duration-200">Stories</a>
+      </div>
+      <a href="#contact" class="flex items-center gap-2 px-5 py-2.5 bg-white rounded-full hover:bg-neutral-200 transition-all duration-300 group shadow-lg shadow-white/5">
+        <span class="relative flex h-2 w-2">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-500 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-green-600"></span>
+        </span>
+        <span class="text-sm font-bold text-neutral-950">Available</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="z-10 max-w-5xl mr-auto ml-auto pt-32 pr-6 pb-20 pl-6 relative">
+
+  <!-- HERO SECTION -->
+  <section class="min-h-[80vh] flex items-center mb-8 relative">
+    <div class="flex flex-col md:flex-row items-center justify-between gap-12 w-full">
+      <!-- Left: Text -->
+      <div class="flex-1 max-w-2xl">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-neutral-800 bg-neutral-900/60 text-xs text-neutral-400 font-medium mb-8 backdrop-blur-sm">
+          <span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-500 opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-green-600"></span></span>
+          Available for new ventures
+        </div>
+        <h1 class="text-5xl md:text-6xl font-bold text-white leading-[1.05] tracking-tight mb-6">
+          I Build A.I. Automation that <span class="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-fuchsia-400">accelerate</span> business growth.
+        </h1>
+        <p class="text-neutral-400 text-lg leading-relaxed mb-10 max-w-xl">
+          Full-stack Product Engineer focusing on B2B tools and developer leverage. I create specialized micro-SaaS products that solve specific scaling pains.
+        </p>
+        <div class="flex items-center gap-4">
+          <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3 bg-white text-neutral-950 rounded-full font-semibold text-sm hover:bg-neutral-200 transition-all duration-300 shadow-lg shadow-white/10">
+            View Portfolio
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 border border-neutral-700 text-neutral-300 rounded-full font-semibold text-sm hover:border-neutral-500 hover:text-white transition-all duration-300">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+            Book a call
+          </a>
+        </div>
+      </div>
+      <!-- Right: Profile Card -->
+      <div class="relative flex-shrink-0">
+        <div class="relative w-[280px] rounded-[24px] overflow-hidden border border-white/10 bg-neutral-900/60 backdrop-blur-sm shadow-2xl shadow-violet-500/10 p-4">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=533&fit=crop&crop=face" alt="Profile" class="w-full rounded-[16px] object-cover aspect-[3/4]">
+          <div class="mt-3 px-1">
+            <p class="text-white font-semibold text-sm">Garry Audie</p>
+            <p class="text-neutral-400 text-xs">Product Engineer</p>
+          </div>
+        </div>
+        <!-- Floating metric badge -->
+        <div class="absolute -bottom-4 -left-8 bg-neutral-900 border border-neutral-800 rounded-2xl px-4 py-3 shadow-xl flex items-center gap-3 backdrop-blur-sm">
+          <div class="flex -space-x-2">
+            <div class="w-7 h-7 rounded-full bg-violet-500 border-2 border-neutral-900 flex items-center justify-center text-[8px] font-bold text-white">JP</div>
+            <div class="w-7 h-7 rounded-full bg-fuchsia-500 border-2 border-neutral-900 flex items-center justify-center text-[8px] font-bold text-white">AS</div>
+            <div class="w-7 h-7 rounded-full bg-gradient-to-br from-violet-500 to-fuchsia-600 border-2 border-neutral-900 flex items-center justify-center text-[8px] font-bold text-white">+4</div>
+          </div>
+          <div>
+            <p class="text-neutral-500 text-[9px] uppercase tracking-wider font-medium">Recent Clients</p>
+            <p class="text-white text-xs font-semibold">Shipped 6 apps</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS ROW -->
+  <section class="grid grid-cols-2 md:grid-cols-4 border-y bg-neutral-950/30 border-neutral-800/50 mb-24 pt-8 pb-8 relative backdrop-blur-sm gap-x-4 gap-y-4">
+    <div class="absolute inset-0 bg-gradient-to-r from-transparent via-neutral-900/50 to-transparent pointer-events-none"></div>
+    <div class="relative flex flex-col gap-1 px-4 border-l border-neutral-800/50 first:border-0">
+      <span class="text-xs font-medium text-neutral-500 uppercase tracking-wider">Total MRR</span>
+      <span class="text-2xl font-semibold text-neutral-100 tracking-tight">$4,250</span>
+    </div>
+    <div class="relative flex flex-col gap-1 px-4 border-l border-neutral-800/50">
+      <span class="text-xs font-medium text-neutral-500 uppercase tracking-wider">Founders Helped</span>
+      <span class="text-2xl font-semibold text-neutral-100 tracking-tight">240+</span>
+    </div>
+    <div class="relative flex flex-col gap-1 px-4 border-l border-neutral-800/50">
+      <span class="text-xs font-medium text-neutral-500 uppercase tracking-wider">Products</span>
+      <span class="text-2xl font-semibold text-neutral-100 tracking-tight">5 Shipped</span>
+    </div>
+    <div class="relative flex flex-col gap-1 px-4 border-l border-neutral-800/50">
+      <span class="text-xs font-medium text-neutral-500 uppercase tracking-wider">Acquisitions</span>
+      <span class="text-2xl font-semibold text-neutral-100 tracking-tight">1</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section class="mb-32" id="projects">
+    <div class="flex items-end justify-between mb-10">
+      <h2 class="text-xl font-semibold text-neutral-100 tracking-tight flex items-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-violet-400"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg>
+        Selected Projects
+      </h2>
+      <a href="#" class="text-sm text-neutral-500 hover:text-neutral-300 transition-colors flex items-center gap-1.5 group">
+        View Archive <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" class="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+      </a>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Project 1 -->
+      <div class="group hover:border-white/10 transition-all duration-300 bg-[#121212] border-white/5 border rounded-[32px] p-2.5 relative shadow-2xl">
+        <div class="relative aspect-[16/11] w-full bg-gradient-to-br from-[#1e1b4b] via-[#0f1016] to-[#020202] rounded-[24px] overflow-hidden flex items-center justify-center">
+          <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_var(--tw-gradient-stops))] from-violet-500/10 via-transparent to-transparent opacity-50"></div>
+          <div class="relative w-3/4 h-3/4 bg-white/[0.03] backdrop-blur-sm rounded-xl border border-white/[0.05] p-6 flex flex-col gap-5 shadow-2xl transform group-hover:scale-[1.02] transition-transform duration-500">
+            <div class="w-12 h-12 rounded-full bg-violet-500 shadow-[0_0_15px_rgba(139,92,246,0.4)]"></div>
+            <div class="space-y-3 mt-2"><div class="h-2.5 w-1/2 bg-white/10 rounded-full"></div><div class="h-2.5 w-1/3 bg-white/10 rounded-full"></div></div>
+          </div>
+        </div>
+        <div class="px-3 pt-5 pb-3 flex flex-col gap-4">
+          <div class="flex items-end justify-between w-full">
+            <div>
+              <h3 class="text-lg font-medium text-white mb-1 tracking-tight">AdPlay Finance</h3>
+              <p class="text-sm text-neutral-500 font-medium">Fintech Dashboard & Design System</p>
+            </div>
+            <div class="flex gap-2">
+              <span class="text-[10px] font-bold tracking-wider text-neutral-400 bg-white/[0.06] border border-white/[0.05] px-2.5 py-1.5 rounded-md uppercase">Design</span>
+              <span class="text-[10px] font-bold tracking-wider text-neutral-400 bg-white/[0.06] border border-white/[0.05] px-2.5 py-1.5 rounded-md uppercase">Dev</span>
+            </div>
+          </div>
+          <a href="#" class="group/btn flex items-center justify-center gap-2 w-full bg-white/[0.03] hover:bg-white/[0.08] border border-white/[0.08] hover:border-white/10 text-neutral-300 hover:text-white transition-all px-4 py-2.5 rounded-xl text-sm font-medium">
+            View Case Study <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-neutral-500 group-hover/btn:text-white group-hover/btn:translate-x-0.5 transition-transform"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </a>
+        </div>
+      </div>
+      <!-- Project 2 -->
+      <div class="group relative bg-[#121212] p-2.5 rounded-[32px] border border-white/5 hover:border-white/10 transition-all duration-300 shadow-2xl">
+        <div class="relative aspect-[16/11] w-full bg-gradient-to-br from-[#022c22] via-[#05110d] to-[#020202] rounded-[24px] overflow-hidden flex items-center justify-center">
+          <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-emerald-500/10 via-transparent to-transparent opacity-50"></div>
+          <div class="relative w-48 h-48 rounded-full border border-dashed border-white/20 flex items-center justify-center transform group-hover:scale-[1.02] transition-transform duration-500">
+            <div class="absolute inset-0 bg-emerald-500/5 rounded-full blur-2xl opacity-50"></div>
+            <span class="text-white font-bold tracking-[0.2em] text-lg z-10 drop-shadow-lg">ADPLAY</span>
+          </div>
+        </div>
+        <div class="px-3 pt-5 pb-3 flex flex-col gap-4">
+          <div class="flex items-end justify-between w-full">
+            <div>
+              <h3 class="text-lg font-medium text-white mb-1 tracking-tight">AdPlay AI</h3>
+              <p class="text-sm text-neutral-500 font-medium">Conversational Interface</p>
+            </div>
+            <div class="flex gap-2">
+              <span class="text-[10px] font-bold tracking-wider text-neutral-400 bg-white/[0.06] border border-white/[0.05] px-2.5 py-1.5 rounded-md uppercase">Product</span>
+            </div>
+          </div>
+          <a href="#" class="group/btn flex items-center justify-center gap-2 w-full bg-white/[0.03] hover:bg-white/[0.08] border border-white/[0.08] hover:border-white/10 text-neutral-300 hover:text-white transition-all px-4 py-2.5 rounded-xl text-sm font-medium">
+            View Case Study <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="text-neutral-500 group-hover/btn:text-white group-hover/btn:translate-x-0.5 transition-transform"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section class="mb-32 relative p-8 md:p-12 rounded-[32px] border border-white/5 bg-neutral-900/20 backdrop-blur-md overflow-hidden shadow-2xl" id="experiences">
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-violet-500/5 rounded-full blur-[100px] pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-emerald-500/5 rounded-full blur-[100px] pointer-events-none"></div>
+    <h2 class="relative flex items-center gap-3 text-xl font-medium text-neutral-100 tracking-tight mb-10">
+      <div class="flex items-center justify-center w-8 h-8 rounded-lg bg-violet-500/10 border border-violet-500/20 text-violet-400">
+        <iconify-icon icon="solar:suitcase-linear" width="16" height="16"></iconify-icon>
+      </div>
+      Experiences
+    </h2>
+    <div class="relative pl-8 border-l border-neutral-800 space-y-12 ml-3">
+      <!-- Experience 1 -->
+      <div class="relative group">
+        <div class="absolute -left-[39px] top-1.5 h-3.5 w-3.5 rounded-full border-[3px] border-neutral-950 bg-neutral-800 group-hover:bg-violet-500 transition-all duration-300 shadow-[0_0_0_4px_rgba(23,23,23,1)] z-10 group-hover:shadow-[0_0_0_4px_rgba(139,92,246,0.2)]"></div>
+        <div class="flex flex-col sm:flex-row sm:items-center mb-2 justify-between">
+          <h3 class="text-base font-medium text-neutral-200 group-hover:text-violet-300 transition-colors">Senior Product Engineer</h3>
+          <span class="text-xs text-neutral-500 font-mono bg-neutral-950/50 px-2 py-1 rounded border border-neutral-800/50">2023 — Present</span>
+        </div>
+        <div class="text-sm text-neutral-400 mb-3 font-medium">Garry Audie</div>
+        <p class="text-sm text-neutral-500 leading-relaxed max-w-2xl group-hover:text-neutral-400 transition-colors">Leading development on internal developer tooling and dashboards. Implemented new component architecture reducing build times by 40%.</p>
+      </div>
+      <!-- Experience 2 -->
+      <div class="relative group">
+        <div class="absolute -left-[39px] top-1.5 h-3.5 w-3.5 rounded-full border-[3px] border-neutral-950 bg-neutral-800 group-hover:bg-emerald-500 transition-all duration-300 shadow-[0_0_0_4px_rgba(23,23,23,1)] z-10 group-hover:shadow-[0_0_0_4px_rgba(16,185,129,0.2)]"></div>
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-2">
+          <h3 class="text-base font-medium text-neutral-200 group-hover:text-emerald-300 transition-colors">Founder & CTO</h3>
+          <span class="text-xs text-neutral-500 font-mono bg-neutral-950/50 px-2 py-1 rounded border border-neutral-800/50">2021 — 2023</span>
+        </div>
+        <div class="text-sm text-neutral-400 mb-3 font-medium">MetricDash</div>
+        <p class="text-sm text-neutral-500 leading-relaxed max-w-2xl group-hover:text-neutral-400 transition-colors">Bootstrapped privacy-focused analytics platform to $12k MRR. Managed infrastructure on AWS/Kubernetes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION SECTION -->
+  <section class="mb-32 relative p-8 md:p-12 rounded-[32px] border border-white/5 bg-neutral-900/20 backdrop-blur-md overflow-hidden shadow-2xl" id="education">
+    <div class="absolute -top-24 -left-24 w-96 h-96 bg-blue-500/5 rounded-full blur-[100px] pointer-events-none"></div>
+    <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-violet-500/5 rounded-full blur-[100px] pointer-events-none"></div>
+    <h2 class="relative flex items-center gap-3 text-xl font-medium text-neutral-100 tracking-tight mb-10">
+      <div class="flex items-center justify-center w-8 h-8 rounded-lg bg-blue-500/10 border border-blue-500/20 text-blue-400">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+      </div>
+      Education
+    </h2>
+    <div class="relative pl-8 border-l border-neutral-800 space-y-12 ml-3">
+      <div class="relative group">
+        <div class="absolute -left-[39px] top-1.5 h-3.5 w-3.5 rounded-full border-[3px] border-neutral-950 bg-neutral-800 group-hover:bg-blue-500 transition-all duration-300 shadow-[0_0_0_4px_rgba(23,23,23,1)] z-10 group-hover:shadow-[0_0_0_4px_rgba(59,130,246,0.2)]"></div>
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+          <div>
+            <h3 class="text-base font-medium text-neutral-200 group-hover:text-blue-300 transition-colors">University of Computer Science</h3>
+            <p class="text-sm text-neutral-400 mt-1">B.S. Software Engineering</p>
+          </div>
+          <span class="text-xs font-mono text-neutral-500 bg-neutral-950/50 px-2 py-1 rounded border border-neutral-800/50 whitespace-nowrap">2015 — 2019</span>
+        </div>
+        <p class="text-sm text-neutral-500 leading-relaxed mt-3 max-w-2xl group-hover:text-neutral-400 transition-colors">Specialized in Human-Computer Interaction and Distributed Systems. Graduated with Honors.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK SECTION -->
+  <section class="mb-32 relative" id="tech-stack">
+    <div class="flex flex-col mb-10">
+      <h2 class="text-xl font-semibold text-neutral-100 tracking-tight flex items-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" class="text-fuchsia-400" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+        Technical Arsenal
+      </h2>
+      <p class="text-neutral-500 mt-2 text-sm ml-7">Tools and technologies I use to build the future.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="group p-6 rounded-2xl border border-neutral-800 bg-neutral-900/20 hover:bg-neutral-900/40 hover:border-fuchsia-500/30 transition-all duration-300">
+        <div class="w-10 h-10 rounded-lg bg-fuchsia-500/10 flex items-center justify-center text-fuchsia-400 mb-4 border border-fuchsia-500/20">
+          <iconify-icon icon="solar:code-square-bold" width="20"></iconify-icon>
+        </div>
+        <h3 class="text-neutral-200 font-medium mb-4">Languages</h3>
+        <ul class="space-y-2.5">
+          <li class="flex items-center gap-2 text-sm text-neutral-400"><span class="w-1.5 h-1.5 rounded-full bg-fuchsia-500"></span>TypeScript</li>
+          <li class="flex items-center gap-2 text-sm text-neutral-400"><span class="w-1.5 h-1.5 rounded-full bg-fuchsia-500"></span>Python</li>
+          <li class="flex items-center gap-2 text-sm text-neutral-400"><span class="w-1.5 h-1.5 rounded-full bg-fuchsia-500"></span>JavaScript</li>
+        </ul>
+      </div>
+      <div class="group p-6 rounded-2xl border border-neutral-800 bg-neutral-900/20 hover:bg-neutral-900/40 hover:border-blue-500/30 transition-all duration-300">
+        <div class="w-10 h-10 rounded-lg bg-blue-500/10 flex items-center justify-center text-blue-400 mb-4 border border-blue-500/20">
+          <iconify-icon icon="solar:globe-bold" width="20"></iconify-icon>
+        </div>
+        <h3 class="text-neutral-200 font-medium mb-4">Web Development</h3>
+        <ul class="space-y-2.5">
+          <li class="flex items-center gap-2 text-sm text-neutral-400"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>Next.js / React</li>
+          <li class="flex items-center gap-2 text-sm text-neutral-400"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>Tailwind CSS</li>
+          <li class="flex items-center gap-2 text-sm text-neutral-400"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>Modern CSS</li>
+        </ul>
+      </div>
+      <div class="group p-6 rounded-2xl border border-neutral-800 bg-neutral-900/20 hover:bg-neutral-900/40 hover:border-pink-500/30 transition-all duration-300">
+        <div class="w-10 h-10 rounded-lg bg-pink-500/10 flex items-center justify-center text-pink-400 mb-4 border border-pink-500/20">
+          <iconify-icon icon="solar:smart-home-angle-bold" width="20"></iconify-icon>
+        </div>
+        <h3 class="text-neutral-200 font-medium mb-2">Agentic AI</h3>
+        <p class="text-xs text-neutral-500 mb-4 leading-relaxed">Designing autonomous AI agents and intelligent workflows.</p>
+        <ul class="space-y-2.5">
+          <li class="flex items-center gap-2 text-sm text-neutral-400"><span class="w-1.5 h-1.5 rounded-full bg-pink-500"></span>Automation Flows</li>
+          <li class="flex items-center gap-2 text-sm text-neutral-400"><span class="w-1.5 h-1.5 rounded-full bg-pink-500"></span>LLM Integrations</li>
+        </ul>
+      </div>
+      <div class="group p-6 rounded-2xl border border-neutral-800 bg-neutral-900/20 hover:bg-neutral-900/40 hover:border-emerald-500/30 transition-all duration-300">
+        <div class="w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 mb-4 border border-emerald-500/20">
+          <iconify-icon icon="solar:settings-bold" width="20"></iconify-icon>
+        </div>
+        <h3 class="text-neutral-200 font-medium mb-4">Tools</h3>
+        <ul class="space-y-2.5">
+          <li class="flex items-center gap-2 text-sm text-neutral-400"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>Git & GitHub</li>
+          <li class="flex items-center gap-2 text-sm text-neutral-400"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>Figma</li>
+          <li class="flex items-center gap-2 text-sm text-neutral-400"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>Supabase</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA SECTION -->
+  <section id="contact" class="relative rounded-[40px] border border-neutral-800/50 p-1 md:p-1.5 bg-gradient-to-b from-neutral-800/50 to-neutral-950 overflow-hidden group hover:border-violet-500/30 transition-all duration-500 shadow-2xl">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(139,92,246,0.15),transparent_70%)] opacity-0 group-hover:opacity-100 transition-opacity duration-1000"></div>
+    <div class="relative bg-[#0A0A0A] rounded-[36px] overflow-hidden">
+      <div class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:32px_32px] [mask-image:radial-gradient(ellipse_at_center,black_50%,transparent_100%)]"></div>
+      <div class="relative z-10 px-8 py-16 md:p-20 flex flex-col items-center justify-center text-center">
+        <div class="mb-8 animate-fade-up">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/5 border border-emerald-500/20 text-emerald-400 text-sm font-medium shadow-[0_0_20px_-5px_rgba(16,185,129,0.3)] backdrop-blur-md">
+            <span class="relative flex h-2.5 w-2.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+            </span>
+            <span>Available for new projects</span>
+          </div>
+        </div>
+        <h2 class="animate-fade-up delay-100 text-4xl md:text-6xl font-semibold text-white tracking-tight mb-6 max-w-2xl mx-auto leading-[1.1]">
+          Ready to build your next <span class="bg-clip-text text-transparent bg-gradient-to-r from-violet-400 via-fuchsia-400 to-violet-400 animate-gradient-text font-bold bg-[length:200%_auto]">product</span>?
+        </h2>
+        <p class="animate-fade-up delay-200 text-neutral-400 text-lg md:text-xl leading-relaxed max-w-xl mx-auto mb-10">
+          Let's discuss your challenges and build a roadmap to scale your business efficiently.
+        </p>
+        <div class="animate-fade-up delay-300 flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
+          <a href="#" class="group/btn w-full sm:w-auto relative flex items-center justify-center gap-3 bg-white text-neutral-950 px-8 py-4 rounded-2xl text-base font-bold hover:bg-neutral-200 transition-all shadow-[0_0_40px_-10px_rgba(255,255,255,0.3)] hover:shadow-[0_0_60px_-10px_rgba(255,255,255,0.5)] hover:-translate-y-1 active:scale-95 duration-300">
+            <iconify-icon icon="solar:letter-linear" width="24" class="group-hover/btn:rotate-12 transition-transform duration-300"></iconify-icon>
+            <span>Email Me</span>
+          </a>
+          <button class="group/btn w-full sm:w-auto flex items-center justify-center gap-3 bg-neutral-800/50 border border-neutral-700 text-neutral-200 px-8 py-4 rounded-2xl text-base font-semibold hover:bg-neutral-800 hover:text-white hover:border-neutral-500 transition-all hover:-translate-y-1 active:scale-95 backdrop-blur-md duration-300">
+            <span>Book a Call</span>
+            <iconify-icon icon="solar:calendar-linear" width="24" class="group-hover/btn:-rotate-12 transition-transform duration-300"></iconify-icon>
+          </button>
+        </div>
+      </div>
+      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-3/4 h-32 bg-violet-500/20 blur-[100px] pointer-events-none rounded-full mix-blend-screen"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="mt-24 py-8 border-t border-neutral-800/50 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-neutral-500">
+    <div class="flex items-center gap-2">
+      <span class="font-medium text-neutral-400">Garry Audie</span>
+      <span>&copy; 2024</span>
+    </div>
+    <div class="flex items-center gap-6">
+      <a href="#" class="hover:text-neutral-300 transition-colors">Twitter</a>
+      <a href="#" class="hover:text-neutral-300 transition-colors">GitHub</a>
+      <a href="#" class="hover:text-neutral-300 transition-colors">LinkedIn</a>
+    </div>
+  </footer>
+
+  </main>
+</body>
+</html>
